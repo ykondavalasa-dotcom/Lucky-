@@ -1,18 +1,30 @@
 <!DOCTYPE html>
-<html lang="te">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lucky Video Page</title>
+    <title>I Love You ♥️ Lucky</title>
+    <style>
+        body {
+            background-color: #ffe6f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Arial', sans-serif;
+            color: #ff0066;
+            flex-direction: column;
+        }
+        h1 {
+            font-size: 3em;
+        }
+        p {
+            font-size: 1.5em;
+        }
+    </style>
 </head>
 <body>
-    <h1>Lucky Video Page ❤️</h1>
-
-    <!-- Video display -->
-    <video width="640" height="360" controls>
-        <source src="lucky.mp4" type="video/mp4">
-        మీ బ్రౌజర్ video support చెయ్యడం లేదు.
-    </video>
+    <h1>I Love You ♥️</h1>
+    <p>Lucky ❤️</p>
 </body>
-</html># Lucky-
-# I ❤️ YOU, Lucky! Happy Valentine's Day 💖
+</html>
